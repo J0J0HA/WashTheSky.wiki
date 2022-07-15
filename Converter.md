@@ -1,0 +1,2 @@
+Since version 1.0.0 you can use the converter. It has one Input slot (top left corner) and three output slots (right). It can be used to wash things to get multiple outputs.
+For most recipes you need to insert a wooden water bucket first. Then insert any washable material and it will be put to the left. The waterbucket gets emptied and moved to the output slot at the bottom.
